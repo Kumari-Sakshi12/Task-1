@@ -32,7 +32,11 @@ Task-1/
 ## How to Run
 
 1. Download or clone the repository.
+<<<<<<< HEAD
 2. Open `task 1.html` in any web browser.
+=======
+2. Open `index.html` in any web browser.
+>>>>>>> 5b1b9521e200949e7561b863b7366787e19e3a35
 3. Click the button to see the JavaScript functionality.
 
 ## Author
